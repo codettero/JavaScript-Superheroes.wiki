@@ -1,5 +1,6 @@
 * [Home](https://github.com/codettero/JavaScript-Superheroes/wiki)
 * [1. Introducere in HTML, CSS si JS]()
 * [2. Introducere in Angular](https://github.com/codettero/JavaScript-Superheroes/wiki/2.-Introducere-in-Angular)
-    * [2.1 Prima Componenta](https://github.com/codettero/JavaScript-Superheroes/wiki/2.1-Prima-Componenta)   
+    * [2.1 Prima componenta](https://github.com/codettero/JavaScript-Superheroes/wiki/2.1-Prima-Componenta)   
     * [2.2 Lista de eroi](https://github.com/codettero/JavaScript-Superheroes/wiki/2.2-Lista-de-Eroi) 
+    * [2.3 Editarea eroilor](https://github.com/codettero/JavaScript-Superheroes/wiki/2.3-Editarea-Eroilor)
