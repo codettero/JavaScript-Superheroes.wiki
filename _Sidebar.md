@@ -1,5 +1,4 @@
-* [Home](https://github.com/codettero/JavaScript-Superheroes/wiki)
-Introducere in Angular](https://github.com/codettero/JavaScript-Superheroes/wiki/2.-Introducere-in-Angular)
+* [Introducere in Angular](https://github.com/codettero/JavaScript-Superheroes/wiki/2.-Introducere-in-Angular)
     * [1 Prima componenta](https://github.com/codettero/JavaScript-Superheroes/wiki/2.1-Prima-Componenta)
     * [2 Lista de eroi](https://github.com/codettero/JavaScript-Superheroes/wiki/2.2-Lista-de-Eroi) 
     * [3. Serviciul pentru Eroi](https://github.com/codettero/JavaScript-Superheroes/wiki/2.3-Serviciul-pentru-Eroi)  
