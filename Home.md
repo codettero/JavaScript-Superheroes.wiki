@@ -2,20 +2,18 @@
 
 ## 0. Pregatire proiect
 
-(Aici o sa punem informatii despre cum o sa deschida elevii proiectul, poate un screenshot cu structura de fisiere, si alte informatii de intro pe care o sa le identificam)
-
-> Temporary
-
 ```
 git clone https://github.com/codettero/JavaScript-Superheroes.git
 ```
 
+sau download proiectul ca arhiva zip:
+
 ```
-git checkout day2_ng_start
+https://github.com/codettero/JavaScript-Superheroes/archive/master.zip
 ```
 
 ```
-cd Day2_Angular/ngSuperHeroes_start
+cd Day2_AngularSuperheroes/ngSuperHeroes_start/
 ```
 
 ```
