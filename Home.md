@@ -17,7 +17,7 @@ cd Day2_AngularSuperheroes/ngSuperHeroes_start/
 ```
 
 ```
-npm install
+npm install -- dev && npm install -g @angular/cli
 ```
 
 Pentru a rula proiectul, navigati din linia de comanda in folderul priectului si rulati comanda:
