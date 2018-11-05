@@ -17,7 +17,7 @@ cd Day2_AngularSuperheroes/ngSuperHeroes_start/
 ```
 
 ```
-npm install -- dev && npm install -g @angular/cli
+npm install --dev && npm install -g @angular/cli
 ```
 
 Pentru a rula proiectul, navigati din linia de comanda in folderul priectului si rulati comanda:
@@ -33,7 +33,7 @@ http://localhost:4200
 ```
 Daca totul a fost ok, veti vedea in browserul vostru aceeasi imagine ca mai jos:
 
-(insert poza cu screenshot aplicatie in starea ei de START)
+![Start Image](https://github.com/codettero/JavaScript-Superheroes/blob/master/Day2_AngularSuperheroes/ngSuperheroes_start_image.png)
 
 ### Cuprinsul cursului:
 
